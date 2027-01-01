@@ -279,3 +279,10 @@ Starting Chandy-Lamport Snapshot
 
 
 
+
+---
+
+## Contributors
+
+- [Parvathy Krishna A](https://github.com/parvathy2907)
+- Shruti Shri
